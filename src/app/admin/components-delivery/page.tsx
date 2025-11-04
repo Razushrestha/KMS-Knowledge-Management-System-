@@ -155,3 +155,4 @@ export default function ComponentsDeliveryPage() {
       </div>
     </div>
   );
+}
